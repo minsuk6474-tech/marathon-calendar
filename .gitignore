@@ -6,3 +6,5 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+
+# GitHub Pages (Jekyll 건너뛰기)
