@@ -1,7 +1,7 @@
 /* 자동 생성 파일 — data/*.json 을 수정한 뒤 scripts/build.py 를 실행하세요. 직접 편집하지 마세요. */
 window.PARTNERS_DATA = {
   "meta": {
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "provider": "coupang_partners",
     "disclosure": "이 사이트는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
     "guide": "items[].url 에 쿠팡 파트너스에서 발급받은 단축 링크(https://link.coupang.com/a/...)를 넣으면 각 카드의 버튼이 자동으로 활성화됩니다. 빈 문자열이면 '준비 중' 상태로 표시됩니다."
@@ -19,7 +19,7 @@ window.PARTNERS_DATA = {
         "5K"
       ],
       "cta": "쿠팡에서 러닝화 보기",
-      "url": ""
+      "url": "https://link.coupang.com/a/jDOyvWrXZk"
     },
     {
       "id": "running-socks",
@@ -33,7 +33,7 @@ window.PARTNERS_DATA = {
         "5K"
       ],
       "cta": "쿠팡에서 기능성 양말 보기",
-      "url": ""
+      "url": "https://link.coupang.com/a/jDOA0TiP9g"
     },
     {
       "id": "energy-gel",
@@ -45,7 +45,7 @@ window.PARTNERS_DATA = {
         "Half"
       ],
       "cta": "쿠팡에서 에너지젤 보기",
-      "url": ""
+      "url": "https://link.coupang.com/a/jDOCtdRxDM"
     },
     {
       "id": "support-brace",
@@ -58,7 +58,7 @@ window.PARTNERS_DATA = {
         "10K"
       ],
       "cta": "쿠팡에서 보호대 보기",
-      "url": ""
+      "url": "https://link.coupang.com/a/jDOEpS0gaO"
     },
     {
       "id": "running-belt",
@@ -70,7 +70,7 @@ window.PARTNERS_DATA = {
         "Half"
       ],
       "cta": "쿠팡에서 러닝 벨트 보기",
-      "url": ""
+      "url": "https://link.coupang.com/a/jDOGK60eVo"
     },
     {
       "id": "winter-gear",
@@ -81,7 +81,7 @@ window.PARTNERS_DATA = {
         "winter"
       ],
       "cta": "쿠팡에서 동계 용품 보기",
-      "url": ""
+      "url": "https://link.coupang.com/a/jDOH57lDq0"
     }
   ]
 };
