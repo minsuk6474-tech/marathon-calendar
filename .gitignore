@@ -1,0 +1,8 @@
+# 개발용 로컬 산출물 (배포 불필요)
+preview/
+preview.png
+scripts/qa_screenshot.py
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
