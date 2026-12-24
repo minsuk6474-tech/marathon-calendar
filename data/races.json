@@ -2,9 +2,9 @@
   "meta": {
     "title": "전국 러닝·마라톤 대회 캘린더",
     "period": "2026년 12월 말 ~ 2027년 6월",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-24",
     "timezone": "Asia/Seoul",
-    "source_note": "각 대회 공식 홈페이지·접수처와 공개 대회 일정 정보를 2026-12-20 기준으로 대조했습니다. 접수 상태·일정·참가비는 주최 측 사정으로 바뀔 수 있으니 신청 전 공식 홈페이지를 확인하세요."
+    "source_note": "각 대회 공식 홈페이지·접수처와 공개 대회 일정 정보를 2026-12-24 기준으로 대조했습니다(2026-12-23 자 공지 변동사항 반영). 접수 상태·일정·참가비는 주최 측 사정으로 바뀔 수 있으니 신청 전 공식 홈페이지를 확인하세요."
   },
   "races": [
     {
@@ -14,15 +14,19 @@
       "region": "충남",
       "city": "금산",
       "venue": "금산세계인삼엑스포 주차장",
-      "distances": ["Half", "10K", "5K"],
-      "registration_status": "접수중",
-      "registration_period": "2026.10.12 ~ 2026.12.22",
+      "distances": [
+        "Half",
+        "10K",
+        "5K"
+      ],
+      "registration_status": "마감",
+      "registration_period": "2026.10.12 ~ 2026.12.22 (접수 마감)",
       "registration_open": "2026-10-12",
       "registration_close": "2026-12-22",
       "fee": "하프 50,000원 / 10K 50,000원 / 5K 35,000원",
       "official_url": "https://mara1080.com/event/2c881231-b5dd-4ae8-a587-c02d539566af",
-      "note": "정원 3,000명 선착순. 10K·하프 경량패딩(블랙), 5K 기능성 긴팔 티셔츠 지급.",
-      "source_checked": "2026-12-20"
+      "note": "정원 3,000명 선착순. 10K·하프 경량패딩(블랙), 5K 기능성 긴팔 티셔츠 지급. 12.22 접수 마감(공식 접수처 FINAL_CLOSED).",
+      "source_checked": "2026-12-24"
     },
     {
       "id": "yeosu-marine-marathon-2027",
@@ -31,7 +35,12 @@
       "region": "전남",
       "city": "여수",
       "venue": "여수 진남경기장",
-      "distances": ["Full", "Half", "10K", "5K"],
+      "distances": [
+        "Full",
+        "Half",
+        "10K",
+        "5K"
+      ],
       "registration_status": "마감",
       "registration_period": "2026.11.09 ~ 정원 마감 (종목별 순차 접수)",
       "registration_open": "2026-11-09",
@@ -49,7 +58,9 @@
       "region": "제주",
       "city": "제주",
       "venue": "제주도 일원 (요일별 출발지 추후 공지)",
-      "distances": ["Full"],
+      "distances": [
+        "Full"
+      ],
       "registration_status": "마감",
       "registration_period": "2026.10.09 ~ 2026.11.30 (정원 마감)",
       "registration_open": "2026-10-09",
@@ -66,7 +77,11 @@
       "region": "서울",
       "city": "서울(영등포)",
       "venue": "신정교 하부 영롱이 억새구장",
-      "distances": ["Half", "10K", "5K"],
+      "distances": [
+        "Half",
+        "10K",
+        "5K"
+      ],
       "registration_status": "접수중",
       "registration_period": "2026.11.04 ~ 2027.01.17",
       "registration_open": "2026-11-04",
@@ -83,7 +98,10 @@
       "region": "강원",
       "city": "평창",
       "venue": "대관령눈꽃축제장",
-      "distances": ["10K", "5K"],
+      "distances": [
+        "10K",
+        "5K"
+      ],
       "registration_status": "접수중",
       "registration_period": "2026.11.19 ~ 2027.01.31",
       "registration_open": "2026-11-19",
@@ -100,7 +118,11 @@
       "region": "전남",
       "city": "고흥",
       "venue": "고흥만 수변노을공원",
-      "distances": ["Half", "10K", "5K"],
+      "distances": [
+        "Half",
+        "10K",
+        "5K"
+      ],
       "registration_status": "접수중",
       "registration_period": "2026.10.16 ~ 선착순 마감 (공식 시스템 마감 2027.01.01 06:00)",
       "registration_open": "2026-10-16",
@@ -117,7 +139,12 @@
       "region": "전남",
       "city": "해남",
       "venue": "해남군 일원 (집결지 추후 공지)",
-      "distances": ["Full", "Half", "10K", "5K"],
+      "distances": [
+        "Full",
+        "Half",
+        "10K",
+        "5K"
+      ],
       "registration_status": "미정",
       "registration_period": "미정 (공식 홈페이지 확인)",
       "registration_open": null,
@@ -134,7 +161,11 @@
       "region": "경남",
       "city": "밀양",
       "venue": "밀양종합운동장",
-      "distances": ["Half", "10K", "5K"],
+      "distances": [
+        "Half",
+        "10K",
+        "5K"
+      ],
       "registration_status": "마감",
       "registration_period": "2026.11.02 ~ 2027.01.10 (정원 마감)",
       "registration_open": "2026-11-02",
@@ -151,7 +182,12 @@
       "region": "서울",
       "city": "서울(영등포)",
       "venue": "신정교 하부 영롱이 억새구장",
-      "distances": ["32K", "Half", "10K", "5K"],
+      "distances": [
+        "32K",
+        "Half",
+        "10K",
+        "5K"
+      ],
       "registration_status": "접수중",
       "registration_period": "2026.11.04 ~ 2027.02.14",
       "registration_open": "2026-11-04",
@@ -168,7 +204,12 @@
       "region": "서울",
       "city": "서울(성북)",
       "venue": "성북구 우이천 다목적광장",
-      "distances": ["Full", "32K", "Half", "10K"],
+      "distances": [
+        "Full",
+        "32K",
+        "Half",
+        "10K"
+      ],
       "registration_status": "마감",
       "registration_period": "2026.12.08 ~ 2027.01.22 (부문별 선착순 마감)",
       "registration_open": "2026-12-08",
@@ -185,15 +226,20 @@
       "region": "서울",
       "city": "서울(영등포)",
       "venue": "여의도 한강공원 물빛광장",
-      "distances": ["32K", "Half", "10K", "5K"],
+      "distances": [
+        "32K",
+        "Half",
+        "10K",
+        "5K"
+      ],
       "registration_status": "접수중",
-      "registration_period": "2026.11.23 ~ 선착순 3,000명 마감",
-      "registration_open": "2026-11-23",
-      "registration_close": null,
+      "registration_period": "2026.11 ~ 2027.01.19 16:00 (선착순 3,000명)",
+      "registration_open": null,
+      "registration_close": "2027-01-19",
       "fee": "32.195K 65,000원 / 하프 60,000원 / 10K 50,000원 / 5K 40,000원",
       "official_url": "https://dkrun.co.kr/",
-      "note": "32.195K는 마감되어 12.29~30 이틀간 추가 접수 예정. 수익금 일부는 소아암 어린이 치료비로 기부.",
-      "source_checked": "2026-12-20"
+      "note": "32.195K는 마감되어 12.29~30 이틀간 추가 접수 예정. 정보수정·취소·환불 2027.01.19 16:00까지. 수익금 일부는 소아암 어린이 치료비로 기부.",
+      "source_checked": "2026-12-24"
     },
     {
       "id": "daegu-marathon-2027",
@@ -202,15 +248,19 @@
       "region": "대구",
       "city": "대구",
       "venue": "국채보상공원 및 시내 일원",
-      "distances": ["Full", "10K", "5K"],
-      "registration_status": "접수예정",
-      "registration_period": "3차 추가접수 2026.12.22 10:00 ~ 18:00 (1·2차 마감)",
+      "distances": [
+        "Full",
+        "10K",
+        "5K"
+      ],
+      "registration_status": "마감",
+      "registration_period": "3차 추가접수 2026.12.22 10:00 ~ 18:00 · 결제 2026.12.23 ~ 12.24 23:59 (최종 접수 종료)",
       "registration_open": "2026-12-22",
       "registration_close": "2026-12-22",
       "fee": "풀 90,000원 / 10K 60,000원 / 5K 30,000원",
       "official_url": "https://daegumarathon.daegu.go.kr/",
-      "note": "3차 추가접수는 전 종목(풀 1,640명·10K 630명·5K 30명), 결제 12.23~24. 3차 접수분은 환불 불가. 2027년은 국채보상공원 출발·도착.",
-      "source_checked": "2026-12-20"
+      "note": "3차 최종 접수(풀 1,640명·10K 630명·건강달리기 30명)는 12.22 종료, 접수자 결제는 12.24 23:59까지. 3차 접수분은 취소·환불 불가. 2027년은 국채보상운동기념공원 출발·도착.",
+      "source_checked": "2026-12-24"
     },
     {
       "id": "jeongeup-donghak-2027",
@@ -219,7 +269,12 @@
       "region": "전북",
       "city": "정읍",
       "venue": "정읍체육트레이닝센터",
-      "distances": ["Full", "30K", "10K", "5K"],
+      "distances": [
+        "Full",
+        "30K",
+        "10K",
+        "5K"
+      ],
       "registration_status": "접수중",
       "registration_period": "2026.11.17 ~ 2027.01.20 23:59",
       "registration_open": "2026-11-17",
@@ -236,7 +291,11 @@
       "region": "경기",
       "city": "수원",
       "venue": "수원종합운동장",
-      "distances": ["Half", "10K", "5K"],
+      "distances": [
+        "Half",
+        "10K",
+        "5K"
+      ],
       "registration_status": "접수중",
       "registration_period": "2026.11.20 ~ 선착순 마감 (하프 조기 마감 · 10K·5K 추가 접수 중)",
       "registration_open": "2026-11-20",
@@ -253,7 +312,12 @@
       "region": "전북",
       "city": "전주",
       "venue": "전주월드컵경기장",
-      "distances": ["31K", "Half", "10K", "5K"],
+      "distances": [
+        "31K",
+        "Half",
+        "10K",
+        "5K"
+      ],
       "registration_status": "접수중",
       "registration_period": "2차 접수 2026.12.17 ~ 2027.01.21 00:00",
       "registration_open": "2026-12-17",
@@ -270,7 +334,10 @@
       "region": "경기",
       "city": "부천",
       "venue": "부천중앙공원 ~ 심곡천 일원 (집결 부천시청)",
-      "distances": ["10K", "3.5K"],
+      "distances": [
+        "10K",
+        "3.5K"
+      ],
       "registration_status": "접수중",
       "registration_period": "2026.11.10 14:00 ~ 2027.01.06 16:00",
       "registration_open": "2026-11-10",
@@ -287,7 +354,11 @@
       "region": "전북",
       "city": "무주",
       "venue": "무주 등나무운동장",
-      "distances": ["Half", "10K", "5K"],
+      "distances": [
+        "Half",
+        "10K",
+        "5K"
+      ],
       "registration_status": "접수중",
       "registration_period": "~ 2027.01.31 (선착순 3,000명)",
       "registration_open": null,
@@ -304,7 +375,11 @@
       "region": "충남",
       "city": "금산",
       "venue": "금산인삼엑스포주차장",
-      "distances": ["Half", "10K", "5K"],
+      "distances": [
+        "Half",
+        "10K",
+        "5K"
+      ],
       "registration_status": "접수중",
       "registration_period": "~ 2027.01.31 (선착순 3,000명)",
       "registration_open": null,
@@ -321,7 +396,11 @@
       "region": "부산",
       "city": "부산(사하)",
       "venue": "다대포해수욕장 일원",
-      "distances": ["Half", "10K", "5K"],
+      "distances": [
+        "Half",
+        "10K",
+        "5K"
+      ],
       "registration_status": "접수중",
       "registration_period": "2026.11.17 ~ 선착순 마감 (12.07 15:00 추가 접수 중)",
       "registration_open": "2026-11-17",
@@ -338,7 +417,11 @@
       "region": "경기",
       "city": "이천",
       "venue": "이천종합운동장",
-      "distances": ["Half", "10K", "5K"],
+      "distances": [
+        "Half",
+        "10K",
+        "5K"
+      ],
       "registration_status": "접수중",
       "registration_period": "~ 2027.02.28 (선착순)",
       "registration_open": null,
@@ -355,7 +438,10 @@
       "region": "경북",
       "city": "포항",
       "venue": "송도해수욕장 일원",
-      "distances": ["10K", "5K"],
+      "distances": [
+        "10K",
+        "5K"
+      ],
       "registration_status": "접수예정",
       "registration_period": "공식 홈페이지 확인 (주최측 등록 정보 2027.01.04 ~ 2027.01.31)",
       "registration_open": "2027-01-04",
@@ -372,7 +458,10 @@
       "region": "서울",
       "city": "서울(종로·송파)",
       "venue": "광화문광장 (10km는 잠실종합운동장)",
-      "distances": ["Full", "10K"],
+      "distances": [
+        "Full",
+        "10K"
+      ],
       "registration_status": "마감",
       "registration_period": "2026.06.01 ~ 2026.06.04 (국내 접수 조기 매진)",
       "registration_open": "2026-06-01",
@@ -389,7 +478,10 @@
       "region": "강원",
       "city": "춘천",
       "venue": "소양강댐 하류 주차장",
-      "distances": ["10K", "5K"],
+      "distances": [
+        "10K",
+        "5K"
+      ],
       "registration_status": "접수중",
       "registration_period": "2026.12.02 08:00 ~ 2027.02.12 18:00",
       "registration_open": "2026-12-02",
@@ -406,15 +498,20 @@
       "region": "울산",
       "city": "울산",
       "venue": "태화강국가정원 야외공연장",
-      "distances": ["Full", "Half", "10K", "5K"],
+      "distances": [
+        "Full",
+        "Half",
+        "10K",
+        "5K"
+      ],
       "registration_status": "접수예정",
-      "registration_period": "2027.01.01 ~ 2027.02.21",
-      "registration_open": "2027-01-01",
-      "registration_close": "2027-02-21",
+      "registration_period": "2027.01.11 10:00 ~ 2027.02.04 18:00",
+      "registration_open": "2027-01-11",
+      "registration_close": "2027-02-04",
       "fee": "풀 45,000원 / 하프 40,000원 / 10K 40,000원 / 5K 20,000원",
-      "official_url": "https://www.ulsanmaeilmara.com/",
-      "note": "접수 시작일은 예정. 홈페이지 개편으로 별도 접수 페이지가 열릴 예정이며 12월 중 공식 인스타그램(@ulsanmaeil)에 안내.",
-      "source_checked": "2026-12-20"
+      "official_url": "https://marathon.iusm.co.kr/",
+      "note": "공식 홈페이지(marathon.iusm.co.kr) 공지 기준. 접수 2027.01.11(월) 10:00 ~ 02.04(목) 18:00, 선착순·모집 인원 충족 시 조기 마감. 환불 2027.02.10~02.17 18:00. 부모 동반 5km 초등학생(2015~2020년생) 선착순 200명 무료.",
+      "source_checked": "2026-12-24"
     },
     {
       "id": "goyang-half-2027",
@@ -423,7 +520,9 @@
       "region": "경기",
       "city": "고양",
       "venue": "고양종합운동장",
-      "distances": ["Half"],
+      "distances": [
+        "Half"
+      ],
       "registration_status": "접수예정",
       "registration_period": "2027.01.14 14:00 ~ 2027.02.19 17:00",
       "registration_open": "2027-01-14",
@@ -440,33 +539,40 @@
       "region": "제주",
       "city": "제주(한림)",
       "venue": "한림종합운동장",
-      "distances": ["미정"],
-      "registration_status": "미정",
-      "registration_period": "미정 (공식 홈페이지 확인)",
-      "registration_open": null,
+      "distances": [
+        "Half",
+        "10K"
+      ],
+      "registration_status": "접수예정",
+      "registration_period": "2027.01.11 14:00 ~ 정원 마감 시 조기 종료",
+      "registration_open": "2027-01-11",
       "registration_close": null,
       "fee": "미정 (공식 홈페이지 확인)",
       "official_url": "http://marathon.jejumbc.com/",
-      "note": "제주MBC 티저 영상에서 2027.03.28 개최·한림종합운동장 확정. 종목·접수 일정·참가비는 공식 신청 메뉴 '준비 중'.",
-      "source_checked": "2026-12-20"
+      "note": "공식 홈페이지 2027 대회 안내 기준. 접수 2027.01.11(월) 14:00 시작, 정원 마감 시 조기 종료. 취소·환불 2027.01.22(금) 14:00 마감. 대회일 2027.03.28(일) 09:00, 한림종합운동장.",
+      "source_checked": "2026-12-24"
     },
     {
       "id": "gyeongju-cherry-2027",
       "name": "제34회 경주벚꽃마라톤대회",
-      "date": "미정",
-      "date_text": "미정 (예년 4월 첫째 주 토요일, 2026년은 4.4 개최)",
+      "date": "2027-04-03",
+      "date_text": "2027.04.03(토)",
       "region": "경북",
       "city": "경주",
-      "venue": "보문관광단지 일원 (2026년 기준)",
-      "distances": ["Half", "10K", "5K"],
-      "registration_status": "미정",
-      "registration_period": "미정 (공식 홈페이지 확인)",
+      "venue": "보문관광단지 및 경주 시내 일원",
+      "distances": [
+        "Half",
+        "10K",
+        "5K"
+      ],
+      "registration_status": "접수예정",
+      "registration_period": "2027년 1월 첫째 주 오픈 예정 (정확한 일시는 공식 공지 확인)",
       "registration_open": null,
       "registration_close": null,
-      "fee": "미정 (2026년 기준 하프·10K 50,000원 / 5K 30,000원)",
+      "fee": "하프 50,000원 / 10K 50,000원 / 5K 30,000원 (2027 공지 기준)",
       "official_url": "https://www.cherrymarathon.co.kr/",
-      "note": "공식 홈페이지에 아직 2026년(제33회) 정보만 게시. 2027년 개최일·접수 일정이 발표되면 이 항목을 업데이트해야 합니다.",
-      "source_checked": "2026-12-20"
+      "note": "2026-12-22 공식 홈페이지·공식 인스타그램(@gj_cherry_marathon) 공지에서 2027.04.03(토) 개최 확정. 접수는 2027년 1월 첫째 주 오픈 예정이며 정확한 날짜·시각은 공식 인스타그램에서 안내. 공식 홈페이지는 준비 중.",
+      "source_checked": "2026-12-24"
     },
     {
       "id": "yeongju-sobaeksan-2027",
@@ -475,7 +581,12 @@
       "region": "경북",
       "city": "영주",
       "venue": "영주시민운동장 및 시내 일원",
-      "distances": ["Full", "Half", "10K", "5K"],
+      "distances": [
+        "Full",
+        "Half",
+        "10K",
+        "5K"
+      ],
       "registration_status": "접수중",
       "registration_period": "2026.11.23 ~ 선착순 마감 (총 15,000명)",
       "registration_open": "2026-11-23",
@@ -492,7 +603,12 @@
       "region": "충남",
       "city": "금산",
       "venue": "금산 인삼 엑스포 광장",
-      "distances": ["Full", "Half", "10K", "4K"],
+      "distances": [
+        "Full",
+        "Half",
+        "10K",
+        "4K"
+      ],
       "registration_status": "접수중",
       "registration_period": "~ 2027.03.30 (공식 시스템 마감 2027.03.31 06:00)",
       "registration_open": null,
@@ -509,7 +625,11 @@
       "region": "인천",
       "city": "인천",
       "venue": "인천아시아드주경기장",
-      "distances": ["Full", "10K", "5K"],
+      "distances": [
+        "Full",
+        "10K",
+        "5K"
+      ],
       "registration_status": "접수중",
       "registration_period": "2026.10.22 ~ 선착순 마감 (추가 접수 2026.11.14 13:00~)",
       "registration_open": "2026-10-22",
@@ -526,15 +646,19 @@
       "region": "울산",
       "city": "울산(남구)",
       "venue": "태화강 둔치 (태화교 밑)",
-      "distances": ["Half", "10K", "5K"],
-      "registration_status": "접수예정",
-      "registration_period": "2026.12.21 09:00 ~ 선착순 마감 (3,000명)",
+      "distances": [
+        "Half",
+        "10K",
+        "5K"
+      ],
+      "registration_status": "마감",
+      "registration_period": "2026.12.21 09:00 ~ 정원 3,000명 마감",
       "registration_open": "2026-12-21",
       "registration_close": null,
       "fee": "하프 35,000원 / 10K 30,000원 / 5K 25,000원",
       "official_url": "https://gorae-2027-load-check.poisedname32.chatgpt.site/",
-      "note": "울산광역시 남구육상연맹 주최. 공식 접수처 주소가 임시 형태라 접수 당일 공식 안내를 다시 확인하세요.",
-      "source_checked": "2026-12-20"
+      "note": "공식 접수처에 '참가 신청이 마감되었습니다' 안내(2026-12-24 확인). 개인·단체 합산 3,000명 입금 완료 시 마감. 하프 08:00·10km 08:10·5km 08:20 출발.",
+      "source_checked": "2026-12-24"
     },
     {
       "id": "gijang-oceanview-2027",
@@ -543,7 +667,11 @@
       "region": "부산",
       "city": "부산(기장)",
       "venue": "부산 오시리아 일원",
-      "distances": ["Half", "10K", "3K"],
+      "distances": [
+        "Half",
+        "10K",
+        "3K"
+      ],
       "registration_status": "마감",
       "registration_period": "2026.11.01 ~ 정원 마감 (9,500명)",
       "registration_open": "2026-11-01",
@@ -560,7 +688,11 @@
       "region": "경북",
       "city": "포항",
       "venue": "포항종합운동장",
-      "distances": ["Half", "10K", "5K"],
+      "distances": [
+        "Half",
+        "10K",
+        "5K"
+      ],
       "registration_status": "마감",
       "registration_period": "2026.12.17 10:00 ~ 1차 접수 종료 (추가 접수 추후 공지)",
       "registration_open": "2026-12-17",
@@ -577,7 +709,10 @@
       "region": "서울",
       "city": "서울(종로)",
       "venue": "광화문광장 (출발)",
-      "distances": ["Half", "10K"],
+      "distances": [
+        "Half",
+        "10K"
+      ],
       "registration_status": "미정",
       "registration_period": "미정 (공식 홈페이지 확인)",
       "registration_open": null,
@@ -594,15 +729,19 @@
       "region": "울산",
       "city": "울산(남구)",
       "venue": "울산문수국제양궁장",
-      "distances": ["Half", "10K", "5K"],
-      "registration_status": "접수예정",
+      "distances": [
+        "Half",
+        "10K",
+        "5K"
+      ],
+      "registration_status": "접수중",
       "registration_period": "2026.12.22 10:30 ~ 2027.02.26 23:59",
       "registration_open": "2026-12-22",
       "registration_close": "2027-02-26",
       "fee": "하프 50,000원 / 10K 45,000원 / 5K 40,000원",
       "official_url": "https://www.ulsanrunfesta.com/",
-      "note": "울산MBC 주최, 선착순 8,000명. 취소·환불 2027.03.05 23:59까지.",
-      "source_checked": "2026-12-20"
+      "note": "울산MBC 주최, 선착순 8,000명. 2026.12.22 10:30 접수 시작(카드결제·계좌이체 병행). 취소·환불 2027.03.05 23:59까지.",
+      "source_checked": "2026-12-24"
     },
     {
       "id": "seoul-citizen-marathon-2027",
@@ -611,15 +750,20 @@
       "region": "서울",
       "city": "서울(영등포)",
       "venue": "여의도 한강공원 물빛광장",
-      "distances": ["Half", "10K", "5K", "3K"],
+      "distances": [
+        "Half",
+        "10K",
+        "5K",
+        "3K"
+      ],
       "registration_status": "접수예정",
-      "registration_period": "2027.01.18 ~ 2027.03.30",
+      "registration_period": "2027.01.18 10:00 ~ 2027.02.22",
       "registration_open": "2027-01-18",
-      "registration_close": "2027-03-30",
+      "registration_close": "2027-02-22",
       "fee": "하프 70,000원 / 10K 60,000원 / 5K 50,000원 / 3K 걷기 40,000원",
       "official_url": "https://soaam.runningdr.co.kr/",
-      "note": "선착순 3,000명. 수익금은 소아암 어린이 치료비로 기부.",
-      "source_checked": "2026-12-20"
+      "note": "선착순 3,000명. 공식 홈페이지 공지(12.21) 기준 접수 2027.01.18 10:00 ~ 02.22. 수익금은 소아암 어린이 치료비로 기부.",
+      "source_checked": "2026-12-24"
     },
     {
       "id": "saebyeok-gangbyeon-2027",
@@ -628,7 +772,12 @@
       "region": "서울",
       "city": "서울(영등포)",
       "venue": "여의도 한강공원 물빛광장",
-      "distances": ["Half", "10K", "5K", "3K"],
+      "distances": [
+        "Half",
+        "10K",
+        "5K",
+        "3K"
+      ],
       "registration_status": "접수예정",
       "registration_period": "2027.01.25 ~ 2027.02.26",
       "registration_open": "2027-01-25",
@@ -645,7 +794,11 @@
       "region": "부산",
       "city": "부산(부산진)",
       "venue": "부산학생교육문화회관 앞 광장",
-      "distances": ["Half", "10K", "6K"],
+      "distances": [
+        "Half",
+        "10K",
+        "6K"
+      ],
       "registration_status": "접수예정",
       "registration_period": "2027.01.01 ~ 2027.04.30",
       "registration_open": "2027-01-01",
@@ -662,7 +815,11 @@
       "region": "경북",
       "city": "영덕",
       "venue": "고래불해수욕장 일원",
-      "distances": ["Half", "10K", "5K"],
+      "distances": [
+        "Half",
+        "10K",
+        "5K"
+      ],
       "registration_status": "접수예정",
       "registration_period": "2027.01.01 ~ 2027.03.25 16:00 (12월 접수분 이후 재개)",
       "registration_open": "2027-01-01",

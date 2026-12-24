@@ -3,9 +3,9 @@ window.RACES_DATA = {
   "meta": {
     "title": "전국 러닝·마라톤 대회 캘린더",
     "period": "2026년 12월 말 ~ 2027년 6월",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-24",
     "timezone": "Asia/Seoul",
-    "source_note": "각 대회 공식 홈페이지·접수처와 공개 대회 일정 정보를 2026-12-20 기준으로 대조했습니다. 접수 상태·일정·참가비는 주최 측 사정으로 바뀔 수 있으니 신청 전 공식 홈페이지를 확인하세요."
+    "source_note": "각 대회 공식 홈페이지·접수처와 공개 대회 일정 정보를 2026-12-24 기준으로 대조했습니다(2026-12-23 자 공지 변동사항 반영). 접수 상태·일정·참가비는 주최 측 사정으로 바뀔 수 있으니 신청 전 공식 홈페이지를 확인하세요."
   },
   "races": [
     {
@@ -20,14 +20,14 @@ window.RACES_DATA = {
         "10K",
         "5K"
       ],
-      "registration_status": "접수중",
-      "registration_period": "2026.10.12 ~ 2026.12.22",
+      "registration_status": "마감",
+      "registration_period": "2026.10.12 ~ 2026.12.22 (접수 마감)",
       "registration_open": "2026-10-12",
       "registration_close": "2026-12-22",
       "fee": "하프 50,000원 / 10K 50,000원 / 5K 35,000원",
       "official_url": "https://mara1080.com/event/2c881231-b5dd-4ae8-a587-c02d539566af",
-      "note": "정원 3,000명 선착순. 10K·하프 경량패딩(블랙), 5K 기능성 긴팔 티셔츠 지급.",
-      "source_checked": "2026-12-20"
+      "note": "정원 3,000명 선착순. 10K·하프 경량패딩(블랙), 5K 기능성 긴팔 티셔츠 지급. 12.22 접수 마감(공식 접수처 FINAL_CLOSED).",
+      "source_checked": "2026-12-24"
     },
     {
       "id": "yeosu-marine-marathon-2027",
@@ -234,13 +234,13 @@ window.RACES_DATA = {
         "5K"
       ],
       "registration_status": "접수중",
-      "registration_period": "2026.11.23 ~ 선착순 3,000명 마감",
-      "registration_open": "2026-11-23",
-      "registration_close": null,
+      "registration_period": "2026.11 ~ 2027.01.19 16:00 (선착순 3,000명)",
+      "registration_open": null,
+      "registration_close": "2027-01-19",
       "fee": "32.195K 65,000원 / 하프 60,000원 / 10K 50,000원 / 5K 40,000원",
       "official_url": "https://dkrun.co.kr/",
-      "note": "32.195K는 마감되어 12.29~30 이틀간 추가 접수 예정. 수익금 일부는 소아암 어린이 치료비로 기부.",
-      "source_checked": "2026-12-20"
+      "note": "32.195K는 마감되어 12.29~30 이틀간 추가 접수 예정. 정보수정·취소·환불 2027.01.19 16:00까지. 수익금 일부는 소아암 어린이 치료비로 기부.",
+      "source_checked": "2026-12-24"
     },
     {
       "id": "daegu-marathon-2027",
@@ -254,14 +254,14 @@ window.RACES_DATA = {
         "10K",
         "5K"
       ],
-      "registration_status": "접수예정",
-      "registration_period": "3차 추가접수 2026.12.22 10:00 ~ 18:00 (1·2차 마감)",
+      "registration_status": "마감",
+      "registration_period": "3차 추가접수 2026.12.22 10:00 ~ 18:00 · 결제 2026.12.23 ~ 12.24 23:59 (최종 접수 종료)",
       "registration_open": "2026-12-22",
       "registration_close": "2026-12-22",
       "fee": "풀 90,000원 / 10K 60,000원 / 5K 30,000원",
       "official_url": "https://daegumarathon.daegu.go.kr/",
-      "note": "3차 추가접수는 전 종목(풀 1,640명·10K 630명·5K 30명), 결제 12.23~24. 3차 접수분은 환불 불가. 2027년은 국채보상공원 출발·도착.",
-      "source_checked": "2026-12-20"
+      "note": "3차 최종 접수(풀 1,640명·10K 630명·건강달리기 30명)는 12.22 종료, 접수자 결제는 12.24 23:59까지. 3차 접수분은 취소·환불 불가. 2027년은 국채보상운동기념공원 출발·도착.",
+      "source_checked": "2026-12-24"
     },
     {
       "id": "jeongeup-donghak-2027",
@@ -506,13 +506,13 @@ window.RACES_DATA = {
         "5K"
       ],
       "registration_status": "접수예정",
-      "registration_period": "2027.01.01 ~ 2027.02.21",
-      "registration_open": "2027-01-01",
-      "registration_close": "2027-02-21",
+      "registration_period": "2027.01.11 10:00 ~ 2027.02.04 18:00",
+      "registration_open": "2027-01-11",
+      "registration_close": "2027-02-04",
       "fee": "풀 45,000원 / 하프 40,000원 / 10K 40,000원 / 5K 20,000원",
-      "official_url": "https://www.ulsanmaeilmara.com/",
-      "note": "접수 시작일은 예정. 홈페이지 개편으로 별도 접수 페이지가 열릴 예정이며 12월 중 공식 인스타그램(@ulsanmaeil)에 안내.",
-      "source_checked": "2026-12-20"
+      "official_url": "https://marathon.iusm.co.kr/",
+      "note": "공식 홈페이지(marathon.iusm.co.kr) 공지 기준. 접수 2027.01.11(월) 10:00 ~ 02.04(목) 18:00, 선착순·모집 인원 충족 시 조기 마감. 환불 2027.02.10~02.17 18:00. 부모 동반 5km 초등학생(2015~2020년생) 선착순 200명 무료.",
+      "source_checked": "2026-12-24"
     },
     {
       "id": "goyang-half-2027",
@@ -541,38 +541,39 @@ window.RACES_DATA = {
       "city": "제주(한림)",
       "venue": "한림종합운동장",
       "distances": [
-        "미정"
+        "Half",
+        "10K"
       ],
-      "registration_status": "미정",
-      "registration_period": "미정 (공식 홈페이지 확인)",
-      "registration_open": null,
+      "registration_status": "접수예정",
+      "registration_period": "2027.01.11 14:00 ~ 정원 마감 시 조기 종료",
+      "registration_open": "2027-01-11",
       "registration_close": null,
       "fee": "미정 (공식 홈페이지 확인)",
       "official_url": "http://marathon.jejumbc.com/",
-      "note": "제주MBC 티저 영상에서 2027.03.28 개최·한림종합운동장 확정. 종목·접수 일정·참가비는 공식 신청 메뉴 '준비 중'.",
-      "source_checked": "2026-12-20"
+      "note": "공식 홈페이지 2027 대회 안내 기준. 접수 2027.01.11(월) 14:00 시작, 정원 마감 시 조기 종료. 취소·환불 2027.01.22(금) 14:00 마감. 대회일 2027.03.28(일) 09:00, 한림종합운동장.",
+      "source_checked": "2026-12-24"
     },
     {
       "id": "gyeongju-cherry-2027",
       "name": "제34회 경주벚꽃마라톤대회",
-      "date": "미정",
-      "date_text": "미정 (예년 4월 첫째 주 토요일, 2026년은 4.4 개최)",
+      "date": "2027-04-03",
+      "date_text": "2027.04.03(토)",
       "region": "경북",
       "city": "경주",
-      "venue": "보문관광단지 일원 (2026년 기준)",
+      "venue": "보문관광단지 및 경주 시내 일원",
       "distances": [
         "Half",
         "10K",
         "5K"
       ],
-      "registration_status": "미정",
-      "registration_period": "미정 (공식 홈페이지 확인)",
+      "registration_status": "접수예정",
+      "registration_period": "2027년 1월 첫째 주 오픈 예정 (정확한 일시는 공식 공지 확인)",
       "registration_open": null,
       "registration_close": null,
-      "fee": "미정 (2026년 기준 하프·10K 50,000원 / 5K 30,000원)",
+      "fee": "하프 50,000원 / 10K 50,000원 / 5K 30,000원 (2027 공지 기준)",
       "official_url": "https://www.cherrymarathon.co.kr/",
-      "note": "공식 홈페이지에 아직 2026년(제33회) 정보만 게시. 2027년 개최일·접수 일정이 발표되면 이 항목을 업데이트해야 합니다.",
-      "source_checked": "2026-12-20"
+      "note": "2026-12-22 공식 홈페이지·공식 인스타그램(@gj_cherry_marathon) 공지에서 2027.04.03(토) 개최 확정. 접수는 2027년 1월 첫째 주 오픈 예정이며 정확한 날짜·시각은 공식 인스타그램에서 안내. 공식 홈페이지는 준비 중.",
+      "source_checked": "2026-12-24"
     },
     {
       "id": "yeongju-sobaeksan-2027",
@@ -651,14 +652,14 @@ window.RACES_DATA = {
         "10K",
         "5K"
       ],
-      "registration_status": "접수예정",
-      "registration_period": "2026.12.21 09:00 ~ 선착순 마감 (3,000명)",
+      "registration_status": "마감",
+      "registration_period": "2026.12.21 09:00 ~ 정원 3,000명 마감",
       "registration_open": "2026-12-21",
       "registration_close": null,
       "fee": "하프 35,000원 / 10K 30,000원 / 5K 25,000원",
       "official_url": "https://gorae-2027-load-check.poisedname32.chatgpt.site/",
-      "note": "울산광역시 남구육상연맹 주최. 공식 접수처 주소가 임시 형태라 접수 당일 공식 안내를 다시 확인하세요.",
-      "source_checked": "2026-12-20"
+      "note": "공식 접수처에 '참가 신청이 마감되었습니다' 안내(2026-12-24 확인). 개인·단체 합산 3,000명 입금 완료 시 마감. 하프 08:00·10km 08:10·5km 08:20 출발.",
+      "source_checked": "2026-12-24"
     },
     {
       "id": "gijang-oceanview-2027",
@@ -734,14 +735,14 @@ window.RACES_DATA = {
         "10K",
         "5K"
       ],
-      "registration_status": "접수예정",
+      "registration_status": "접수중",
       "registration_period": "2026.12.22 10:30 ~ 2027.02.26 23:59",
       "registration_open": "2026-12-22",
       "registration_close": "2027-02-26",
       "fee": "하프 50,000원 / 10K 45,000원 / 5K 40,000원",
       "official_url": "https://www.ulsanrunfesta.com/",
-      "note": "울산MBC 주최, 선착순 8,000명. 취소·환불 2027.03.05 23:59까지.",
-      "source_checked": "2026-12-20"
+      "note": "울산MBC 주최, 선착순 8,000명. 2026.12.22 10:30 접수 시작(카드결제·계좌이체 병행). 취소·환불 2027.03.05 23:59까지.",
+      "source_checked": "2026-12-24"
     },
     {
       "id": "seoul-citizen-marathon-2027",
@@ -757,13 +758,13 @@ window.RACES_DATA = {
         "3K"
       ],
       "registration_status": "접수예정",
-      "registration_period": "2027.01.18 ~ 2027.03.30",
+      "registration_period": "2027.01.18 10:00 ~ 2027.02.22",
       "registration_open": "2027-01-18",
-      "registration_close": "2027-03-30",
+      "registration_close": "2027-02-22",
       "fee": "하프 70,000원 / 10K 60,000원 / 5K 50,000원 / 3K 걷기 40,000원",
       "official_url": "https://soaam.runningdr.co.kr/",
-      "note": "선착순 3,000명. 수익금은 소아암 어린이 치료비로 기부.",
-      "source_checked": "2026-12-20"
+      "note": "선착순 3,000명. 공식 홈페이지 공지(12.21) 기준 접수 2027.01.18 10:00 ~ 02.22. 수익금은 소아암 어린이 치료비로 기부.",
+      "source_checked": "2026-12-24"
     },
     {
       "id": "saebyeok-gangbyeon-2027",
